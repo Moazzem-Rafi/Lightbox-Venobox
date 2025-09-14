@@ -1,0 +1,94 @@
+/* All Common css Start */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a,
+a:hover {
+    text-decoration: none;
+    display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+
+/* All Common css End */
+
+/* Light Box Part Start */
+#lightBoxPart {
+    padding: 120px 0;
+    background-image: linear-gradient(to right top,
+            #e93903,
+            #fa4812,
+            #e9bf03,
+            #04acca,
+            #056bf1);
+}
+
+.lightTex h2 {
+    padding-bottom: 20px;
+    text-align: center;
+    color: #130f40;
+    text-transform: uppercase;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Cossette Titre", sans-serif;
+}
+
+/* Light Box Part End */
+
+/* Veno Box Part Start */
+#venoBoxPart {
+    padding: 100px 0;
+    background: linear-gradient(to right top,
+            #7e02b8,
+            #7902c9,
+            #5f02aa,
+            #5f04c7,
+            #5603c2,
+            #3b04d1,
+            #3302e0,
+            #1234f3,
+            #024175,
+            #0391c9,
+            #03a2ad,
+            #03bdda);
+}
+
+.venoTex h2 {
+    padding-bottom: px;
+    text-align: center;
+    color: #130f40;
+    text-transform: uppercase;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Cossette Titre", sans-serif;
+}
+
+.venoVideo img {
+    padding: 60px 0;
+
+}
+
+.fa-circle-play {
+    text-align: center;
+    font-size: 50px;
+    font-weight: 500;
+    color: #ffffff;
+    position: relative;
+    top: -180px;
+    left: 150px;
+}
+
+/* Veno Box Part End */
